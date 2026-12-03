@@ -362,7 +362,22 @@
     "https://www.datadoghq.com/blog/datadog-opentelemetry/": "2026-12-02",
     "https://www.datadoghq.com/blog/aws-glue-data-observability/": "2026-12-02",
     "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/": "2026-12-02",
-    "https://www.wiz.io/blog/wiz-green-agent-generally-available": "2026-12-02"
+    "https://www.wiz.io/blog/wiz-green-agent-generally-available": "2026-12-02",
+    "https://computer.rip/2026-12-02-advent-2.html": "2026-12-03",
+    "https://dustri.org/b/snuffleupagus-0150-gomphotheriidae.html": "2026-12-03",
+    "https://blog.coredump.cx/p/not-all-frontiers-are-worth-pacing": "2026-12-03",
+    "https://blog.coredump.cx/p/if-it-floats": "2026-12-03",
+    "https://advisory.splunk.com/advisories/SVD-2026-1201": "2026-12-03",
+    "https://shellsharks.com/notes/2026/12/02/dedicember-elena": "2026-12-03",
+    "https://detect.fyi/threat-hunting-for-typosquatting-and-masquerading-using-damerau-levenshtein-distance-74ed228d210f?source=rss----d5fd8f494f6a---4": "2026-12-03",
+    "https://detect.fyi/implementing-a-damerau-levenshtein-distance-function-in-kql-85a7df0e7b66?source=rss----d5fd8f494f6a---4": "2026-12-03",
+    "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/": "2026-12-03",
+    "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/": "2026-12-03",
+    "https://www.sentinelone.com/blog/agents-in-the-soc-data-you-own-verdicts-you-can-inspect-limits-you-set/": "2026-12-03",
+    "https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/": "2026-12-03",
+    "https://www.datadoghq.com/blog/how-american-family-insurance-untangled-service-detection-for-hundreds-of-java-apps-with-datadog-apm/": "2026-12-03",
+    "https://portswigger.net/research/hypertext-mischief-language": "2026-12-03",
+    "https://www.wiz.io/blog/introducing-wiz-for-saas-security": "2026-12-03"
   },
-  "last_updated": "2026-12-02T05:39:20.923180+00:00"
+  "last_updated": "2026-12-03T10:04:57.644892+00:00"
 }
