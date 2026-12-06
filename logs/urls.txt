@@ -1887,3 +1887,6 @@
 [2026-12-05] https://blog.christophetd.fr/cryptopocalypse-or-lack-thereof/
 [2026-12-05] https://computer.rip/2026-12-04-advent-4.html
 [2026-12-05] https://www.datadoghq.com/blog/ai/datadog-at-neurips-2026/
+[2026-12-06] https://computer.rip/2026-12-05-advent-5.html
+[2026-12-06] https://mrbruh.com/zoom/
+[2026-12-06] https://taggart-tech.com/proton/
