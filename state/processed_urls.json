@@ -451,7 +451,25 @@
     "https://www.datadoghq.com/blog/agentic-tracking-plans-product-analytics/": "2026-12-09",
     "https://www.datadoghq.com/blog/rum-bits-ai/": "2026-12-09",
     "https://www.wiz.io/blog/wiz-openvex": "2026-12-09",
-    "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability": "2026-12-09"
+    "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability": "2026-12-09",
+    "https://seclab.cyshield.com/posts/beyond-the-quantum-threat-how-ai-is-accelerating-cryptographic-risk/": "2026-12-11",
+    "https://computer.rip/2026-12-10-advent-10.html": "2026-12-11",
+    "https://computer.rip/2026-12-09-advent-9.html": "2026-12-11",
+    "https://eaton-works.com/2026/12/10/god-mode-at-the-border/": "2026-12-11",
+    "https://blog.doyensec.com/2026/12/10/glucose_intro.html": "2026-12-11",
+    "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html": "2026-12-11",
+    "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/": "2026-12-11",
+    "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/": "2026-12-11",
+    "https://trustedsec.com/blog/nemesiis-detection-and-response": "2026-12-11",
+    "https://www.sentinelone.com/blog/cybersecurity-2027-the-year-ahead-in-agents-trust-and-resilience/": "2026-12-11",
+    "https://www.aquasec.com/blog/ai-agent-security-runtime-control/": "2026-12-11",
+    "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/": "2026-12-11",
+    "https://www.datadoghq.com/blog/monitor-google-cloud-run-jobs/": "2026-12-11",
+    "https://www.datadoghq.com/blog/introducing-dogbase/": "2026-12-11",
+    "https://www.datadoghq.com/blog/pqc-transition/": "2026-12-11",
+    "https://www.blackhillsinfosec.com/ai-assisted-bug-hunting/": "2026-12-11",
+    "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html": "2026-12-11",
+    "https://www.wiz.io/blog/introducing-wiz-dev-companion": "2026-12-11"
   },
-  "last_updated": "2026-12-09T23:19:08.457947+00:00"
+  "last_updated": "2026-12-11T01:23:44.479821+00:00"
 }
