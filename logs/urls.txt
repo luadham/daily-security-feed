@@ -1967,3 +1967,4 @@
 [2026-12-12] https://0xdf.gitlab.io/2026/12/12/htb-connected.html
 [2026-12-12] https://blog.coredump.cx/p/lets-make-a-theremin
 [2026-12-12] https://portswigger.net/research/pwned-as-intended
+[2026-12-13] https://computer.rip/2026-12-12-advent-12.html
