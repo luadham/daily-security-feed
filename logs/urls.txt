@@ -1968,3 +1968,15 @@
 [2026-12-12] https://blog.coredump.cx/p/lets-make-a-theremin
 [2026-12-12] https://portswigger.net/research/pwned-as-intended
 [2026-12-13] https://computer.rip/2026-12-12-advent-12.html
+[2026-12-15] https://computer.rip/2026-12-14-advent-14.html
+[2026-12-15] https://computer.rip/2026-12-13-advent-13.html
+[2026-12-15] https://blog.doyensec.com/2026/12/14/breaking-cgms-over-bluetooth.html
+[2026-12-15] https://taggart-tech.com/edge/
+[2026-12-15] https://awssecuritydigest.com/past-issues/aws-security-digest-291
+[2026-12-15] https://unit42.paloaltonetworks.com/booba-project-extortion/
+[2026-12-15] https://securitylabs.datadoghq.com/articles/introducing-kangal-open-source-macos-forensics/
+[2026-12-15] https://www.sonarsource.com/blog/sonarqube-cloud-us-region-is-now-open/
+[2026-12-15] https://www.sonarsource.com/blog/sonarqube-server-2026-6-release/
+[2026-12-15] https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results
+[2026-12-15] https://www.datadoghq.com/blog/engineering/scaling-api-security-findings-with-streaming-and-bounded-memory/
+[2026-12-15] https://www.datadoghq.com/blog/durable-ai-agents/
