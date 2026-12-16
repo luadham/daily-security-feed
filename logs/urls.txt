@@ -1992,3 +1992,16 @@
 [2026-12-16] https://www.sonarsource.com/blog/sonarqube-cloud-now-supports-gitlab-managed-server/
 [2026-12-16] https://www.sonarsource.com/blog/security-posture-starts-with-your-sbom/
 [2026-12-16] https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation
+[2026-12-16] https://shellsharks.com/scrolls/scroll/2026-12-16
+[2026-12-16] https://shellsharks.com/notes/2026/12/15/statboard-insights
+[2026-12-16] https://blog.includesecurity.com/2026/12/cutting-through-the-noise-choosing-the-right-sast-scanner-for-your-team/
+[2026-12-16] https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/
+[2026-12-16] https://salt.security/blog/why-ai-guardrails-arent-enough-lessons-from-breaking-20-guardrails-in-a-week
+[2026-12-16] https://www.datadoghq.com/blog/sca-impacted-infrastructure/
+[2026-12-16] https://www.datadoghq.com/blog/ai-gateway-tool-policies/
+[2026-12-16] https://www.datadoghq.com/blog/aws-lambda-microvm-monitoring/
+[2026-12-16] https://blog.thinkst.com/2026/12/ask-artex-to-shut-itself-down.html
+[2026-12-16] https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz
+[2026-12-16] https://www.wiz.io/blog/nspm-19-critical-infrastructure-cloud-security-wiz
+[2026-12-16] https://www.wiz.io/blog/wiz-workflows-security-automation
+[2026-12-16] https://www.wiz.io/blog/break-the-identity-chain
