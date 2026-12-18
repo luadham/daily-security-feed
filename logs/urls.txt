@@ -2014,3 +2014,15 @@
 [2026-12-17] https://portswigger.net/research/response-header-injection
 [2026-12-17] https://www.datadoghq.com/blog/monitor-tensormesh-inference/
 [2026-12-17] https://www.sonarsource.com/blog/openai-gpt-6-3-astra-evaluation/
+[2026-12-18] https://computer.rip/2026-12-17-advent-17.html
+[2026-12-18] https://starlabs.sg/blog/2026/12-hide-and-sid-the-packer-that-hides-everything-except-its-own-name/
+[2026-12-18] https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/
+[2026-12-18] http://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html
+[2026-12-18] https://salt.security/blog/agents-and-bots-move-at-machine-speed-your-api-security-moves-at-human-speed
+[2026-12-18] https://www.sonarsource.com/blog/code-confidence-formula/
+[2026-12-18] https://www.sonarsource.com/blog/check-your-codes-cryptography/
+[2026-12-18] https://www.datadoghq.com/blog/amazon-ecs-datadog-mcp-server/
+[2026-12-18] https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/
+[2026-12-18] https://www.datadoghq.com/blog/engineering/measuring-agent-experience/
+[2026-12-18] https://www.datadoghq.com/blog/continuous-profiler-reliability-testing/
+[2026-12-18] https://www.wiz.io/blog/defending-against-ai-powered-attacks
