@@ -2066,3 +2066,9 @@
 [2026-12-23] https://www.datadoghq.com/blog/ecs-managed-instances-log-collection/
 [2026-12-23] https://www.datadoghq.com/blog/government-ai-adoption-cloud-lessons/
 [2026-12-23] http://blog.quarkslab.com/analysis-of-a-proprietary-mesh-network-protocol.html
+[2026-12-24] https://blog.scrt.ch/2026/12/23/hacking-the-camera-that-feeds-your-dog/
+[2026-12-24] https://computer.rip/2026-12-23-advent-23.html
+[2026-12-24] https://unit42.paloaltonetworks.com/2026-insights-wrapped/
+[2026-12-24] https://www.wiz.io/blog/ai-cyber-incident-trends-data
+[2026-12-24] https://www.datadoghq.com/blog/serverless-single-step-instrumentation/
+[2026-12-24] https://www.datadoghq.com/blog/openlineage-custom-jobs/
