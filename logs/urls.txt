@@ -2075,3 +2075,4 @@
 [2026-12-25] https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/
 [2026-12-25] https://computer.rip/2026-12-24-advent-24.html
 [2026-12-25] https://binary.ninja/2026/12/24/headless-for-non-commercial.html
+[2026-12-26] https://computer.rip/2026-12-25-advent-25.html
