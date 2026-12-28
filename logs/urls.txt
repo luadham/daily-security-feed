@@ -2078,3 +2078,7 @@
 [2026-12-26] https://computer.rip/2026-12-25-advent-25.html
 [2026-12-27] https://www.uncommonengineer.com/docs/archive/docker-wordpress/index
 [2026-12-27] https://spaceraccoon.dev/the-storm-is-here-to-stay/
+[2026-12-28] https://xaferima.github.io/Medium-personal-post/ai-security/mcp/pentesting/2026/12/27/mcp-for-pentesters-2027.html
+[2026-12-28] https://schaerli.org/weblog/8-40c3/
+[2026-12-28] https://awssecuritydigest.com/past-issues/aws-security-digest-293
+[2026-12-28] https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/
