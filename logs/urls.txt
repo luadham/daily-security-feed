@@ -2082,3 +2082,4 @@
 [2026-12-28] https://schaerli.org/weblog/8-40c3/
 [2026-12-28] https://awssecuritydigest.com/past-issues/aws-security-digest-293
 [2026-12-28] https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/
+[2026-12-29] https://research.openanalysis.net/embedhealth/viewbot/bot/dotnet/amadey/2026/12/28/embedhealth.html
